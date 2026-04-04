@@ -1,11 +1,8 @@
 'use client'
 
-import { useState } from 'react'
 import Link from 'next/link'
-import { motion, AnimatePresence } from 'framer-motion'
 import {
   CheckCircle2,
-  ChevronDown,
   ShieldCheck,
   HeartPulse,
   BookOpen,

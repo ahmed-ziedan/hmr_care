@@ -134,8 +134,7 @@ function ContactFormSection() {
     e.preventDefault()
     setStatus('loading')
     try {
-      const endpoint = process.env.NEXT_PUBLIC_FORMSPREE_CONTACT
-      const res = await fetch(`https://formspree.io/f/mykbbykb`, {
+      const res = await fetch(`https://formspree.io/f/xeeppejo`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(form),

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import {
   CheckCircle2,
   ShieldCheck,
@@ -14,7 +13,6 @@ import {
   AlertTriangle,
   Info,
 } from 'lucide-react'
-import { CONTACT } from '@/lib/constants'
 import ReferralForm from './components/ReferralForm'
 import FAQAccordion from './components/FAQAccordion'
 

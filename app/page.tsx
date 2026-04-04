@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import {
   UserRound,
   Stethoscope,
@@ -72,9 +73,11 @@ function HeroSection() {
 
           {/* Right — Hero Image */}
           <div className="flex items-center justify-center">
-            <img
+            <Image
               src="https://images.unsplash.com/photo-1758691463384-771db2f192b3?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
               alt="HMR Care Consultation"
+              width={1032}
+              height={700}
               className="w-full h-auto object-cover rounded-2xl border border-white/10 shadow-card"
             />
           </div>
