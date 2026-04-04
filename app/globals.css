@@ -3,21 +3,45 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* === Dark Sections (Hero, Stats, CTA banners) === */
+  --color-navy:         #0D0B1F;
+  --color-purple-card:  #1E1535;
+  --color-purple-mid:   #2D1B4E;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* === Brand Accent === */
+  --color-pink:         #E91E8C;
+  --color-pink-light:   #F048A8;
+  --color-pink-muted:   #F9E6F3;
+
+  /* === Light Sections === */
+  --color-white:        #FFFFFF;
+  --color-off-white:    #F8F7FC;
+  --color-gray-50:      #F3F2F8;
+  --color-gray-200:     #E2E0EC;
+  --color-gray-400:     #9B97B2;
+  --color-gray-800:     #1E1C2E;
+
+  /* === Semantic === */
+  --color-success:      #22C55E;
+  --color-warning:      #F59E0B;
+
+  /* === Border Radius === */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  32px;
+
+  /* === Shadows === */
+  --shadow-card:  0 4px 24px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 40px rgba(233,30,140,0.15);
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dmsans), "DM Sans", sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-gray-800);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 @layer utilities {
