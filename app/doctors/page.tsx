@@ -11,7 +11,7 @@ import {
   Phone,
   ClipboardList,
   AlertTriangle,
-  Info,
+
 } from 'lucide-react'
 import ReferralForm from './components/ReferralForm'
 import FAQAccordion from './components/FAQAccordion'
