@@ -7,6 +7,7 @@ import {
   Send,
   Loader2,
   CheckCircle,
+  Info,
 } from 'lucide-react'
 
 const fieldClass =
@@ -49,6 +50,13 @@ export default function ReferralForm() {
           </h2>
           <p className="text-gray-custom-400 text-lg font-body mt-3">
             Fill in the form below and we&apos;ll take it from there.
+          </p>
+        </div>
+
+        <div className="max-w-2xl mx-auto mt-6 mb-8 bg-blue-50 border border-blue-100 rounded-xl p-5 flex items-start gap-3">
+          <Info className="w-5 h-5 text-blue-500 shrink-0 mt-0.5" />
+          <p className="text-blue-800 text-sm font-body leading-relaxed">
+            Referring is simple — email <a href="mailto:referrals@hmrcareaustralia.com.au" className="text-pink hover:underline">referrals@hmrcareaustralia.com.au</a> or fax 08 6337 4012 your referral, and our team will manage the rest. Alternatively, submit the form below and we&apos;ll be in touch promptly. We also offer easy integration of our referral templates into your practice software — no hassle required.
           </p>
         </div>
 

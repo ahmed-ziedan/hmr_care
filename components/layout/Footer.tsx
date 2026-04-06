@@ -13,7 +13,7 @@ export default function Footer() {
             href="/"
             className="font-display font-bold text-xl text-white hover:text-pink transition-colors duration-200"
           >
-            HMR Care
+            HMR Care Australia
           </Link>
           <p className="mt-2 text-sm font-body text-gray-custom-400">
             Safer Medicines. Better Outcomes.

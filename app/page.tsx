@@ -14,6 +14,7 @@ import {
   CheckCircle2,
 } from 'lucide-react'
 import { BentoGrid, BentoGridItem } from '@/components/ui/BentoGrid'
+import ReviewsSection from '@/components/sections/ReviewsSection'
 
 /* ─────────────────────────────────────────
    S1 — Hero
@@ -447,63 +448,8 @@ function PharmacistCTASection() {
 }
 
 /* ─────────────────────────────────────────
-   S7 — Reviews
+   S7 — Reviews (Imported)
 ───────────────────────────────────────── */
-const testimonials = [
-  {
-    quote: 'The HMR service has been invaluable for my patients on complex medication regimens.',
-    author: 'Dr. Sarah M.',
-    role: 'GP',
-  },
-  {
-    quote: 'The process is seamless and the reports are thorough and actionable.',
-    author: 'Dr. James T.',
-    role: 'General Practice',
-  },
-]
-
-function ReviewsSection() {
-  return (
-    <section className="bg-white py-20">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <div className="text-center mb-12">
-          <h2 className="font-display font-bold text-3xl lg:text-4xl text-gray-custom-800">
-            What Our Partners Say
-          </h2>
-        </div>
-
-        {/* Elfsight widget placeholder */}
-        <div className="mb-10">
-          {/* Elfsight widget loads here — needs Google Business Profile link from client */}
-        </div>
-
-        {/* Static fallback testimonial cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {testimonials.map(({ quote, author, role }) => (
-            <div
-              key={author}
-              className="bg-purple-card rounded-xl p-8 flex flex-col gap-5 border border-white/5"
-            >
-              <span className="font-display font-extrabold text-5xl text-pink leading-none select-none">
-                &ldquo;
-              </span>
-              <p className="text-white/80 text-base font-body leading-relaxed -mt-4">
-                {quote}
-              </p>
-              <div className="border-t border-white/10 pt-4">
-                <p className="text-white font-body font-medium text-sm">{author}</p>
-                <p className="text-gray-custom-400 text-xs font-body">{role}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </section>
-  )
-}
-
 /* ─────────────────────────────────────────
    S8 — Fully Covered Banner
 ───────────────────────────────────────── */
