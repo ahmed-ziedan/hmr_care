@@ -4,7 +4,6 @@ import { useState } from 'react'
 import {
   Mail,
   Phone,
-  Smartphone,
   Send,
   Loader2,
   CheckCircle,
@@ -92,10 +91,10 @@ export default function ReferralForm() {
               </div>
 
               {/* Row 3 */}
-              <div className="flex flex-col gap-1.5">
+              {/* <div className="flex flex-col gap-1.5">
                 <label className="text-xs font-medium text-gray-600">Patient Name <span className="text-gray-400">(optional)</span></label>
                 <input name="patientName" value={form.patientName} onChange={handleChange} placeholder="Patient full name" className={fieldClass} />
-              </div>
+              </div> */}
 
               {/* Row 4 */}
               <div className="flex flex-col gap-1.5">
@@ -138,13 +137,10 @@ export default function ReferralForm() {
               <Phone size={16} className="text-pink" />
               08 6337 4000
             </a>
-            <a href="tel:0432330291" className="flex items-center gap-2 text-sm font-body text-gray-custom-800 hover:text-pink transition-colors">
-              <Smartphone size={16} className="text-pink" />
-              0432 330 291
-            </a>
-            <span className="flex items-center gap-2 text-sm font-body text-gray-custom-400">
+
+            <span className="flex items-center gap-2 text-sm font-body ">
               <Send size={16} className="text-pink" />
-              Fax: TBC
+              Fax: 0863374012
             </span>
           </div>
         </div>

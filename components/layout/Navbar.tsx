@@ -24,7 +24,7 @@ export default function Navbar() {
               alt="HMR Care Australia"
               width={100}
               height={90}
-              className="h-12 w-auto object-contain"
+              className="h-16 w-auto object-contain"
 
               priority
             />

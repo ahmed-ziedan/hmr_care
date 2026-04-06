@@ -132,7 +132,7 @@ const steps = [
   {
     num: '4',
     title: 'Conduct & Claim',
-    body: 'Conduct the HMR, upload your report, and claim via the PPA Portal. We take a small coordination fee per referral.',
+    body: 'Conduct the HMR, upload your report, and claim via the PPA Portal.',
     icon: <BriefcaseMedical className="w-5 h-5 text-gray-400 mt-0.5 shrink-0" />,
   },
 ]

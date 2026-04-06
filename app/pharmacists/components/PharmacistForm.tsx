@@ -34,7 +34,7 @@ export default function PharmacistForm() {
   return (
     <section className="bg-white py-20" id="pharmacist-form">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <div className="text-center mb-10">
           <h2 className="font-display font-bold text-3xl lg:text-4xl text-gray-800">
             Express Your Interest
@@ -60,7 +60,7 @@ export default function PharmacistForm() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-              
+
               {/* Row 1 */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
@@ -95,9 +95,9 @@ export default function PharmacistForm() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-1">AHPRA Number *</label>
+                  <label className="block text-sm font-semibold text-gray-700 mb-1">AHPRA Number <span className="text-gray-400 text-xs font-normal">(optional)</span></label>
                   <input
-                    required
+
                     type="text"
                     name="ahpra_number"
                     className="w-full border border-gray-200 rounded-lg px-4 py-3 text-gray-800 focus:outline-none focus:border-pink focus:ring-1 focus:ring-pink"
@@ -108,9 +108,9 @@ export default function PharmacistForm() {
               {/* Row 3 */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                 <div className="md:col-span-2">
-                  <label className="block text-sm font-semibold text-gray-700 mb-1">Location / Suburbs You Can Cover *</label>
+                  <label className="block text-sm font-semibold text-gray-700 mb-1">Location / Suburbs You Can Cover <span className="text-gray-400 text-xs font-normal">(optional)</span></label>
                   <input
-                    required
+
                     type="text"
                     name="location"
                     className="w-full border border-gray-200 rounded-lg px-4 py-3 text-gray-800 focus:outline-none focus:border-pink focus:ring-1 focus:ring-pink"
@@ -139,9 +139,9 @@ export default function PharmacistForm() {
 
               {/* Row 4 */}
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-1">Do you hold a Credentialling certificate? *</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-1">Do you hold a Credentialling certificate? <span className="text-gray-400 text-xs font-normal">(optional)</span></label>
                 <select
-                  required
+
                   name="accreditation_status"
                   defaultValue=""
                   className="w-full border border-gray-200 rounded-lg px-4 py-3 text-gray-800 focus:outline-none focus:border-pink focus:ring-1 focus:ring-pink bg-white"
@@ -155,7 +155,7 @@ export default function PharmacistForm() {
 
               {/* Row 5 */}
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-1">Message / Additional Info (Optional)</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-1">Message / Additional Info <span className="text-gray-400 text-xs font-normal">(optional)</span></label>
                 <textarea
                   name="message"
                   rows={4}
@@ -178,7 +178,7 @@ export default function PharmacistForm() {
               >
                 {status === 'loading' ? 'Submitting...' : 'Submit Application'}
               </button>
-              
+
             </form>
           )}
 
@@ -186,9 +186,9 @@ export default function PharmacistForm() {
           <div className="mt-8 text-center bg-gray-50 rounded-xl p-4 border border-gray-100">
             <p className="text-sm text-gray-500 font-body mb-2">Or contact us directly:</p>
             <div className="flex flex-col sm:flex-row justify-center gap-4 text-sm font-semibold text-gray-800">
-             <a href="mailto:referrals@hmrcareaustralia.com.au" className="hover:text-pink transition-colors">referrals@hmrcareaustralia.com.au</a>
-             <span className="hidden sm:inline text-gray-300">|</span>
-             <a href="tel:0863374000" className="hover:text-pink transition-colors">08 6337 4000</a>
+              <a href="mailto:referrals@hmrcareaustralia.com.au" className="hover:text-pink transition-colors">referrals@hmrcareaustralia.com.au</a>
+              <span className="hidden sm:inline text-gray-300">|</span>
+              <a href="tel:0863374000" className="hover:text-pink transition-colors">08 6337 4000</a>
             </div>
           </div>
         </div>

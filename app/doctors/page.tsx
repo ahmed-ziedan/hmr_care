@@ -78,12 +78,12 @@ function HeroSection() {
             >
               Refer a Patient Now →
             </a>
-            <a
+            {/* <a
               href="#"
               className="inline-flex items-center gap-2 border border-white/30 hover:border-white text-white font-body font-medium text-base px-7 py-3.5 rounded-full transition-colors duration-200"
             >
               Download Referral Template
-            </a>
+            </a> */}
           </div>
 
           {/* Trust Bar */}
@@ -295,7 +295,7 @@ function HowToReferSection() {
               >
                 referrals@hmrcareaustralia.com.au
               </a>
-              <span className="text-gray-400 text-xs">Fax: TBC</span>
+              <span className="text-pink text-xs">Fax: 0863374012</span>
             </div>
           </div>
 
@@ -338,14 +338,14 @@ function HowToReferSection() {
         </div>
 
         {/* CDM Integration note */}
-        <div className="bg-blue-50 border border-blue-100 rounded-xl p-5 flex gap-3 items-start mt-8">
+        {/* <div className="bg-blue-50 border border-blue-100 rounded-xl p-5 flex gap-3 items-start mt-8">
           <Info size={20} className="text-blue-500 shrink-0 mt-0.5 w-5 h-5" />
           <p className="text-blue-800 text-sm leading-relaxed">
             <strong>CDM Integration:</strong> HMRs can be integrated into your Chronic
             Disease Management (CDM) cycle. Refer at Visit 1 (Item 703) and claim at
             Visit 2 (Item 721/723).
           </p>
-        </div>
+        </div> */}
 
       </div>
     </section>

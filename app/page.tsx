@@ -102,7 +102,7 @@ function StatsSection() {
             Why HMR Matters
           </h2>
           <p className="text-gray-custom-400 text-lg font-body">
-            The medication safety crisis in Australia
+            The medication safety burden in Australia
           </p>
         </div>
 
@@ -116,7 +116,7 @@ function StatsSection() {
             description="hospital admissions per year due to medication-related problems"
             header={
               <span className="inline-block bg-pink/10 text-pink text-xs px-3 py-1 rounded-full font-medium">
-                Medication Crisis
+                Medication burden
               </span>
             }
           />

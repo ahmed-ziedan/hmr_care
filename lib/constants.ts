@@ -3,8 +3,7 @@ export const SITE_URL = 'https://www.hmrcareaustralia.com.au'
 
 export const CONTACT = {
   phone: '08 6337 4000',
-  mobile: '0432 330 291',
-  fax: '08 XXXX XXXX', // TBC
+  fax: '08 6337 4012',
   email: 'contact@hmrpharmacist.com.au',
   web: 'www.hmrcareaustralia.com.au',
 }

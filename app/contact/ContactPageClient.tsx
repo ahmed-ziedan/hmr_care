@@ -52,11 +52,13 @@ const contactCards = [
     value: '08 6337 4000',
     href: 'tel:0863374000',
   },
+
+
   {
-    icon: Smartphone,
-    label: 'Mobile',
-    value: '0432 330 291',
-    href: 'tel:0432330291',
+    icon: Printer,
+    label: 'Fax',
+    value: '0863374012',
+    href: 'fax:0863374012',
   },
   {
     icon: Mail,
@@ -64,19 +66,13 @@ const contactCards = [
     value: 'contact@hmrpharmacist.com.au',
     href: 'mailto:contact@hmrpharmacist.com.au',
   },
-  {
-    icon: Printer,
-    label: 'Fax',
-    value: 'TBC — coming soon',
-    href: null,
-  },
 ]
 
 function ContactCardsSection() {
   return (
     <section className="bg-off-white py-20">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-center">
           {contactCards.map(({ icon: Icon, label, value, href }) => (
             <div
               key={label}

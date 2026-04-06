@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { CONTACT } from '@/lib/constants'
-import { Phone, Smartphone, Mail, Globe } from 'lucide-react'
+import { Phone, Mail, Globe, Printer } from 'lucide-react'
 
 export default function Footer() {
   return (
@@ -97,13 +97,10 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2.5 text-sm font-body text-white/70">
-                <Smartphone size={16} className="text-pink/70 shrink-0" />
-                <a
-                  href={`tel:${CONTACT.mobile.replace(/\s/g, '')}`}
-                  className="hover:text-pink transition-colors duration-200"
-                >
-                  {CONTACT.mobile}
-                </a>
+                <Printer size={16} className="text-pink/70 shrink-0" />
+                <span className="text-white/70">
+                  {CONTACT.fax}
+                </span>
               </li>
               <li className="flex items-start gap-2.5 text-sm font-body text-white/70">
                 <Mail size={16} className="text-pink/70 shrink-0 mt-0.5" />
