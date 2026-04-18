@@ -21,7 +21,7 @@ export default function ReviewsSection() {
             What Our Partners Say
           </h2>
           <p className="text-gray-400 text-base font-body mt-3">
-            Real feedback  our customers across Australia.
+            Real feedback our customers across Australia.
           </p>
         </div>
 

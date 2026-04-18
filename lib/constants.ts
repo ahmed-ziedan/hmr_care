@@ -24,5 +24,6 @@ export const NAV_LINKS = [
   { label: 'For GPs', href: '/doctors' },
   { label: 'For Patients', href: '/patients' },
   { label: 'For Pharmacists', href: '/pharmacists' },
+  { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },
 ]
