@@ -32,15 +32,15 @@ The website is a multi-page marketing and educational experience, not a patient 
 
 The website communicates information about HMR and Medicare item references. Eligibility, service details, and program rules should be confirmed with the relevant healthcare and Medicare sources before they are relied on; this repository implements the website experience, not clinical or billing decision logic.
 
-## Technology and integrations
+## Technology, fonts, and integrations
 
 - **Next.js 14** App Router
 - **React 18** and **TypeScript**
 - **Tailwind CSS 3** and Lucide icons
+- **Plus Jakarta Sans** for display headings and **DM Sans** for body text, loaded with `next/font`
 - **Contentful** for blog content
 - **Formspree** for referral, contact, and pharmacist enquiry submissions
 - **Elfsight** for the embedded partner review widget
-- **Google Fonts** via `next/font`, with local font assets under `app/fonts`
 
 ## Routes
 
@@ -63,7 +63,7 @@ app/
 ├── doctors/              # GP information, referral form, and page components
 ├── patients/             # Patient information page
 ├── pharmacists/          # Pharmacist page, form, and FAQ components
-├── fonts/                # Local font assets
+├── fonts/                # Font assets
 ├── layout.tsx            # Root metadata, fonts, navigation, and footer
 └── page.tsx              # Main service landing page
 components/
@@ -77,37 +77,6 @@ lib/
 public/images/             # Brand logos
 ```
 
-## Run locally
+## Content and integrations
 
-### Requirements
-
-- Node.js and npm compatible with the versions in `package.json`
-
-### Install and run
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-### Environment variables
-
-Set the Contentful credentials used by `lib/contentful.ts` in an untracked `.env.local` file:
-
-```dotenv
-CONTENTFUL_SPACE_ID=your_space_id
-CONTENTFUL_ACCESS_TOKEN=your_content_delivery_token
-```
-
-Form submissions are sent to Formspree endpoints configured in the form components. No custom application database or patient account system is included.
-
-## Commands
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the local development server |
-| `npm run build` | Build the Next.js application |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run the configured Next.js lint command |
+Contentful supplies blog entries and cover media to the blog index and article pages. The Contentful client reads `CONTENTFUL_SPACE_ID` and `CONTENTFUL_ACCESS_TOKEN`. Form components submit to their configured Formspree endpoints, while the reviews section loads the Elfsight widget. The website does not provide patient accounts or a custom patient database.
